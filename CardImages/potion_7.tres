@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://d2vqlpvdmgjjo"]
+
+[ext_resource type="Texture2D" uid="uid://diyxba52g0qru" path="res://Assets/potions.png" id="1_rhllq"]
+
+[resource]
+atlas = ExtResource("1_rhllq")
+region = Rect2(370, 500, 250, 450)

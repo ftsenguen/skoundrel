@@ -1,0 +1,69 @@
+[gd_scene load_steps=6 format=3 uid="uid://cj6ojwwa6xdxi"]
+
+[ext_resource type="Script" uid="uid://bicanvb1xlxm4" path="res://game_board.gd" id="1_i37i2"]
+[ext_resource type="Texture2D" uid="uid://n27bc8xuh5a1" path="res://Assets/background.png" id="1_xrvgy"]
+[ext_resource type="Texture2D" uid="uid://d21ho7qdojmov" path="res://Weapons/weapon_1.tres" id="3_17g6i"]
+[ext_resource type="PackedScene" uid="uid://necwfm2i0frc" path="res://card.tscn" id="3_xh13x"]
+[ext_resource type="PackedScene" uid="uid://thivjtc7o77f" path="res://start_menu.tscn" id="5_30eli"]
+
+[node name="GameBoard" type="Node2D"]
+script = ExtResource("1_i37i2")
+
+[node name="Background" type="Sprite2D" parent="."]
+scale = Vector2(0.76171875, 0.6533203)
+texture = ExtResource("1_xrvgy")
+centered = false
+
+[node name="EnemyBox" type="CanvasLayer" parent="."]
+
+[node name="GridContainer" type="GridContainer" parent="EnemyBox"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -300.0
+offset_top = -202.0
+offset_right = 300.0
+offset_bottom = 202.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+theme_override_constants/v_separation = 50
+columns = 2
+
+[node name="Card_1" parent="EnemyBox/GridContainer" instance=ExtResource("3_xh13x")]
+unique_name_in_owner = true
+layout_mode = 2
+value = 200
+type = "Test"
+
+[node name="TextureButton2" type="TextureButton" parent="EnemyBox/GridContainer"]
+custom_minimum_size = Vector2(100, 200)
+layout_mode = 2
+size_flags_horizontal = 6
+size_flags_vertical = 6
+texture_normal = ExtResource("3_17g6i")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureButton3" type="TextureButton" parent="EnemyBox/GridContainer"]
+custom_minimum_size = Vector2(100, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("3_17g6i")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="TextureButton4" type="TextureButton" parent="EnemyBox/GridContainer"]
+custom_minimum_size = Vector2(100, 200)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("3_17g6i")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="StartMenuLayer" parent="." instance=ExtResource("5_30eli")]

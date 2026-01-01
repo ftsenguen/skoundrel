@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://d06vnslj5d0ok"]
+
+[ext_resource type="Script" uid="uid://c45euytq12c3p" path="res://game_state.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://cj6ojwwa6xdxi" path="res://game_board.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Node" groups=["main"]]
+script = ExtResource("1_h2yge")
+
+[node name="GameBoard" parent="." instance=ExtResource("1_ig7tw")]

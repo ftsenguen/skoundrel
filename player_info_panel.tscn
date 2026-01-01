@@ -1,0 +1,38 @@
+[gd_scene load_steps=3 format=3 uid="uid://b4vxfxic3w0p6"]
+
+[ext_resource type="Script" uid="uid://380pr8fraoy1" path="res://player_info_panel.gd" id="1_sp5f8"]
+
+[sub_resource type="Theme" id="Theme_xrvgy"]
+GridContainer/constants/h_separation = 20
+Label/font_sizes/font_size = 40
+
+[node name="PlayerInfoPanel" type="CanvasLayer"]
+script = ExtResource("1_sp5f8")
+
+[node name="GridContainer" type="GridContainer" parent="."]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -114.0
+offset_right = 240.0
+grow_vertical = 0
+theme = SubResource("Theme_xrvgy")
+columns = 2
+
+[node name="HealthLabel" type="Label" parent="GridContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Health:"
+
+[node name="ActualHealth" type="Label" parent="GridContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="WeaponLabel" type="Label" parent="GridContainer"]
+layout_mode = 2
+text = "Weapon:"
+
+[node name="ActualWeapon" type="Label" parent="GridContainer"]
+unique_name_in_owner = true
+layout_mode = 2

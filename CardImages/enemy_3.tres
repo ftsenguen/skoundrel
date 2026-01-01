@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://c1w6fbu4ly7ke"]
+
+[ext_resource type="Texture2D" uid="uid://btc46gu5erya6" path="res://Assets/enemies.png" id="1_gvmbu"]
+
+[resource]
+atlas = ExtResource("1_gvmbu")
+region = Rect2(500, 50, 250, 400)
